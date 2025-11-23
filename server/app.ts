@@ -6,6 +6,7 @@ import express, {
   Response,
   NextFunction,
 } from "express";
+import cors from "cors";
 
 import { registerRoutes } from "./routes";
 
@@ -21,6 +22,8 @@ export function log(message: string, source = "express") {
 }
 
 export const app = express();
+
+app.use(cors());
 
 declare module 'http' {
   interface IncomingMessage {
