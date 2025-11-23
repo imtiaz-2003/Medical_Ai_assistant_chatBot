@@ -1,0 +1,242 @@
+I want you to build a fully production-ready Medical Assistant Chatbot Web App with premium UI design, smooth animations, pro styling, and zero paid APIs so I can deploy on Vercel or Netlify.
+
+Follow all requirements exactly.
+This project must be complete, cleanly structured, and 100% deployable.
+
+🔥 PROJECT NAME
+
+MediPro AI – Advanced Medical Assistant
+
+🧠 CORE APP REQUIREMENTS
+1. Tech Stack
+
+Frontend: HTML + CSS + JavaScript (Vanilla)
+
+Backend: Node.js (Express) in a /api folder for Vercel compatibility
+
+File: /api/chat.js
+
+Use free LLM endpoints such as:
+
+Replit AI free inference
+
+OR open-source model hosted on HuggingFace Inference API Free Tier
+
+NO paid API keys required
+
+🤖 CHATBOT FEATURES
+
+Handles medical questions (general information only)
+
+Categories: Fever, Skin issues, Diet, Stress, Body pains, Sleep, Medicine info
+
+Show medical safety notice
+
+Show typing indicator with animated dots
+
+Chat bubbles with avatars
+
+Auto-scroll to latest message
+
+LocalStorage chat history
+
+"Clear chat" button
+
+Quick question suggestion buttons
+
+Dark & light mode
+
+Download conversation as PDF (html2canvas + jsPDF)
+
+Animated loading skeleton for bot responses
+
+Optional voice (Web Speech API)
+
+🎨 PREMIUM UI DESIGN REQUIREMENTS
+Theme Style
+
+Clean, modern medical theme
+
+Colors:
+
+Blue gradient (#4DA8FF → #0A75E8)
+
+White
+
+Soft gray
+
+Night mode purple/blue for dark mode
+
+Font: Google Fonts → Poppins & Inter
+
+Rounded 2xl radius
+
+Deep shadow (soft)
+
+Glass-morphism effects
+
+Layout
+
+Beautiful navbar with logo + title
+
+Center page width: 950px max
+
+Chat container with:
+
+Rounded corners
+
+Glassmorphism (blur + transparency)
+
+Floating shadow
+
+Fade-in animation
+
+Fully responsive on mobile
+
+Sticky bottom input bar
+
+Chat window scrollable with custom scrollbar
+
+✨ ADVANCED UI/ANIMATION REQUIREMENTS
+
+Add the following:
+
+Smooth fade-in animation for chat bubbles
+
+Slide-up animation for initial load
+
+Button hover: scale + shadow
+
+Chat bubble animation:
+
+User → slide right
+
+Bot → slide left
+
+Animated gradient border around chat container
+
+Animated send button (pulse on hover)
+
+Dark mode with smooth transition
+
+Quick category buttons with hover glow
+
+Modal popup for “About MediPro AI”
+
+Toast notifications (custom built, no libraries)
+
+🛠️ TECHNICAL IMPLEMENTATION DETAILS
+Project Structure
+/index.html
+/style.css
+/script.js
+/api/chat.js
+/vercel.json (for backend routing)
+
+Backend Requirements
+
+Create /api/chat.js
+
+Use Express compatible function for Vercel serverless
+
+Use Replit AI free model endpoint OR HuggingFace free endpoint
+
+Use async/await
+
+CORS enabled
+
+Return JSON: { reply: "…" }
+
+Frontend Requirements
+
+Use fetch() → /api/chat
+
+Show loading skeleton until bot response arrives
+
+Append messages dynamically
+
+Save conversation to localStorage
+
+Dark/light toggle saved in localStorage
+
+PDF export button
+
+🚀 DEPLOYMENT REQUIREMENTS (VERY IMPORTANT)
+FOR VERCEL
+
+Add /vercel.json:
+
+{
+  "version": 2,
+  "builds": [
+    { "src": "index.html", "use": "@vercel/static" },
+    { "src": "api/chat.js", "use": "@vercel/node" }
+  ],
+  "routes": [
+    { "src": "/api/chat", "dest": "/api/chat.js" }
+  ]
+}
+
+FOR NETLIFY
+
+Create /netlify.toml:
+
+[build]
+  command = ""
+  publish = "."
+
+[[redirects]]
+  from = "/api/chat"
+  to = "/.netlify/functions/chat"
+  status = 200
+
+
+Convert backend file to Netlify function when generating code
+
+🧩 MUST-INCLUDE EXTRA FEATURES
+
+Quick-select health category chips
+
+Copy message icon
+
+Download chat history as PDF
+
+About popup
+
+Minimal footer with copyright
+
+Smooth page transition
+
+Error handling (“Model unavailable, try again”)
+
+Animated welcome message
+
+SEO meta tags
+
+🧑‍💻 FINAL DELIVERY EXPECTATIONS
+
+You must produce:
+
+1. Full project code
+
+All files complete.
+
+2. Clean folder structure
+
+Names must match exactly.
+
+3. 100% working chatbot
+
+Using free inference models only.
+
+4. Perfect responsive UI
+
+Modern, elegant, smooth animations.
+
+5. Deployment-ready
+
+Working on Replit, Vercel, and Netlify.
+
+6. NO explanations
+
+Only output the full code files and asset references.
